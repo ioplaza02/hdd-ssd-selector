@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-02T14:59:20.310Z",
+  "updatedAt": "2026-12-03T19:24:34.835Z",
   "products": [
     {
       "id": "avhd-asb",
@@ -73,7 +73,7 @@
           "status": "現行"
         }
       ],
-      "lastCheckedAt": "2026-12-02T14:58:21.001Z"
+      "lastCheckedAt": "2026-12-03T19:23:36.316Z"
     },
     {
       "id": "avhd-asu",
@@ -147,7 +147,7 @@
           "status": "在庫限り"
         }
       ],
-      "lastCheckedAt": "2026-12-02T14:58:35.599Z"
+      "lastCheckedAt": "2026-12-03T19:23:50.526Z"
     },
     {
       "id": "avhd-usb",
@@ -212,7 +212,7 @@
           "status": "現行"
         }
       ],
-      "lastCheckedAt": "2026-12-02T14:58:25.828Z"
+      "lastCheckedAt": "2026-12-03T19:23:40.969Z"
     },
     {
       "id": "avhd-usu",
@@ -286,7 +286,7 @@
           "status": "在庫限り"
         }
       ],
-      "lastCheckedAt": "2026-12-02T14:58:40.592Z"
+      "lastCheckedAt": "2026-12-03T19:23:55.316Z"
     },
     {
       "id": "avhd-wrb",
@@ -351,7 +351,7 @@
           "status": "現行"
         }
       ],
-      "lastCheckedAt": "2026-12-02T14:58:16.121Z"
+      "lastCheckedAt": "2026-12-03T19:23:31.671Z"
     },
     {
       "id": "avhd-wru",
@@ -425,7 +425,7 @@
           "status": "在庫限り"
         }
       ],
-      "lastCheckedAt": "2026-12-02T14:58:30.605Z"
+      "lastCheckedAt": "2026-12-03T19:23:45.735Z"
     },
     {
       "id": "avssd-rs",
@@ -489,7 +489,7 @@
           "status": "現行"
         }
       ],
-      "lastCheckedAt": "2026-12-02T14:57:37.066Z"
+      "lastCheckedAt": "2026-12-03T19:22:53.460Z"
     },
     {
       "id": "hd4-utn",
@@ -597,7 +597,7 @@
           "status": "在庫限り"
         }
       ],
-      "lastCheckedAt": "2026-12-02T14:59:20.310Z"
+      "lastCheckedAt": "2026-12-03T19:24:34.835Z"
     },
     {
       "id": "hd4-utnc",
@@ -705,7 +705,7 @@
           "status": "受注生産"
         }
       ],
-      "lastCheckedAt": "2026-12-02T14:59:15.322Z"
+      "lastCheckedAt": "2026-12-03T19:24:29.754Z"
     },
     {
       "id": "hdcx-utp",
@@ -786,7 +786,7 @@
           "status": "在庫限り"
         }
       ],
-      "lastCheckedAt": "2026-12-02T14:55:25.610Z"
+      "lastCheckedAt": "2026-12-03T19:21:04.075Z"
     },
     {
       "id": "hdd-utb",
@@ -894,7 +894,7 @@
           "status": "在庫限り"
         }
       ],
-      "lastCheckedAt": "2026-12-02T14:55:40.262Z"
+      "lastCheckedAt": "2026-12-03T19:21:18.346Z"
     },
     {
       "id": "hdd-utc",
@@ -1003,7 +1003,7 @@
           "status": "現行"
         }
       ],
-      "lastCheckedAt": "2026-12-02T14:55:35.465Z"
+      "lastCheckedAt": "2026-12-03T19:21:13.637Z"
     },
     {
       "id": "hdja-sutc",
@@ -1093,7 +1093,7 @@
           "status": "現行"
         }
       ],
-      "lastCheckedAt": "2026-12-02T14:56:09.819Z"
+      "lastCheckedAt": "2026-12-03T19:21:46.869Z"
     },
     {
       "id": "hdja-utb",
@@ -1175,7 +1175,7 @@
           "status": "現行"
         }
       ],
-      "lastCheckedAt": "2026-12-02T14:55:15.973Z"
+      "lastCheckedAt": "2026-12-03T19:20:54.569Z"
     },
     {
       "id": "hdja-utnb",
@@ -1320,7 +1320,7 @@
           "status": "在庫限り"
         }
       ],
-      "lastCheckedAt": "2026-12-02T14:55:55.048Z"
+      "lastCheckedAt": "2026-12-03T19:21:32.687Z"
     },
     {
       "id": "hdja-utnc",
@@ -1464,7 +1464,7 @@
           "status": "現行"
         }
       ],
-      "lastCheckedAt": "2026-12-02T14:55:45.078Z"
+      "lastCheckedAt": "2026-12-03T19:21:23.011Z"
     },
     {
       "id": "hdja-utnldb",
@@ -1610,7 +1610,7 @@
           "status": "在庫限り"
         }
       ],
-      "lastCheckedAt": "2026-12-02T14:55:59.804Z"
+      "lastCheckedAt": "2026-12-03T19:21:37.436Z"
     },
     {
       "id": "hdja-utnldc",
@@ -1756,7 +1756,7 @@
           "status": "受注生産"
         }
       ],
-      "lastCheckedAt": "2026-12-02T14:56:04.865Z"
+      "lastCheckedAt": "2026-12-03T19:21:42.095Z"
     },
     {
       "id": "hdja-utr",
@@ -1846,7 +1846,7 @@
           "status": "在庫限り"
         }
       ],
-      "lastCheckedAt": "2026-12-02T14:55:20.722Z"
+      "lastCheckedAt": "2026-12-03T19:20:59.238Z"
     },
     {
       "id": "hdja-utu",
@@ -1927,7 +1927,7 @@
           "status": "現行"
         }
       ],
-      "lastCheckedAt": "2026-12-02T14:55:49.929Z"
+      "lastCheckedAt": "2026-12-03T19:21:27.833Z"
     },
     {
       "id": "hdpd-sutc",
@@ -2006,7 +2006,7 @@
           "status": "現行"
         }
       ],
-      "lastCheckedAt": "2026-12-02T14:56:53.277Z"
+      "lastCheckedAt": "2026-12-03T19:22:10.473Z"
     },
     {
       "id": "hdpd-sutcs",
@@ -2078,169 +2078,7 @@
           "status": "生産終了"
         }
       ],
-      "lastCheckedAt": "2026-12-02T14:56:58.169Z"
-    },
-    {
-      "id": "hdph-utv",
-      "sourceUrl": "https://www.iodata.jp/product/hdd/portable/hdph-utv/index.htm",
-      "seriesName": "HDPH-UTVシリーズ",
-      "category": "portable",
-      "mediaType": "HDD",
-      "formFactor": "portable",
-      "driveCount": 1,
-      "busPower": true,
-      "smartphone": false,
-      "smartphoneNote": null,
-      "tv": true,
-      "tvRecordingMain": false,
-      "pcWindows": true,
-      "pcMac": true,
-      "pcNote": "Windowsパソコン Macパソコン Chromebook USBハードディスク録画に対応したAV機器（対応情報は こちら ）",
-      "gameConsole": false,
-      "gameNote": null,
-      "otherDevices": null,
-      "shockproof": false,
-      "shockNote": null,
-      "encryptionHw": false,
-      "encryptionSw": false,
-      "encryptionNote": null,
-      "deviceConnector": "USB Micro-B×1",
-      "hostConnectors": [
-        "A"
-      ],
-      "cables": "USBケーブル（A-microB USB 5Gbps 約1m）",
-      "cableLengthCm": 100,
-      "interface": "USB 5Gbps（USB 3.2 Gen1） USB 2.0",
-      "macTimeMachine": false,
-      "warrantyYears": 1,
-      "weightG": 160,
-      "dimensions": "1・2TB：約76（W）×114（D）×15（H）mm（但し、突起物を除く） 4TB：約76（W）×114（D）×20（H）mm（但し、突起物を除く）",
-      "features": [
-        "静音設計",
-        "データ移行アプリ内蔵"
-      ],
-      "imageUrl": "https://www.iodata.jp/image/hdph-utv_l.jpg",
-      "speed": null,
-      "variants": [
-        {
-          "sku": "HDPH-UTV1K",
-          "capacityGB": 1000,
-          "color": null,
-          "priceIncTax": 18150,
-          "priceExTax": 16500,
-          "jan": "4957180184364",
-          "status": "生産終了"
-        },
-        {
-          "sku": "HDPH-UTV1NV",
-          "capacityGB": 1000,
-          "color": null,
-          "priceIncTax": 18150,
-          "priceExTax": 16500,
-          "jan": "4957180184425",
-          "status": "生産終了"
-        },
-        {
-          "sku": "HDPH-UTV1W",
-          "capacityGB": 1000,
-          "color": null,
-          "priceIncTax": 18150,
-          "priceExTax": 16500,
-          "jan": "4957180184401",
-          "status": "生産終了"
-        },
-        {
-          "sku": "HDPH-UTV2K",
-          "capacityGB": 2000,
-          "color": null,
-          "priceIncTax": 23100,
-          "priceExTax": 21000,
-          "jan": "4957180184371",
-          "status": "生産終了"
-        },
-        {
-          "sku": "HDPH-UTV2NV",
-          "capacityGB": 2000,
-          "color": null,
-          "priceIncTax": 23100,
-          "priceExTax": 21000,
-          "jan": "4957180184432",
-          "status": "生産終了"
-        },
-        {
-          "sku": "HDPH-UTV2W",
-          "capacityGB": 2000,
-          "color": null,
-          "priceIncTax": 23100,
-          "priceExTax": 21000,
-          "jan": "4957180184418",
-          "status": "生産終了"
-        },
-        {
-          "sku": "HDPH-UTV4DK",
-          "capacityGB": 4000,
-          "color": null,
-          "priceIncTax": 34100,
-          "priceExTax": 31000,
-          "jan": "4957180184388",
-          "status": "生産終了"
-        }
-      ],
-      "lastCheckedAt": "2026-12-02T14:56:48.417Z"
-    },
-    {
-      "id": "hdph-utv5dk",
-      "sourceUrl": "https://www.iodata.jp/product/hdd/portable/hdph-utv5dk/index.htm",
-      "seriesName": "HDPH-UTV5DK",
-      "category": "portable",
-      "mediaType": "HDD",
-      "formFactor": "portable",
-      "driveCount": 1,
-      "busPower": true,
-      "smartphone": false,
-      "smartphoneNote": null,
-      "tv": false,
-      "tvRecordingMain": false,
-      "pcWindows": true,
-      "pcMac": true,
-      "pcNote": "Windowsパソコン Macパソコン Chromebook",
-      "gameConsole": false,
-      "gameNote": null,
-      "otherDevices": null,
-      "shockproof": false,
-      "shockNote": null,
-      "encryptionHw": false,
-      "encryptionSw": false,
-      "encryptionNote": null,
-      "deviceConnector": "USB Micro-B×1",
-      "hostConnectors": [
-        "A"
-      ],
-      "cables": "USBケーブル（A-microB USB 5Gbps 約1m）",
-      "cableLengthCm": 100,
-      "interface": "USB 5Gbps（USB 3.2 Gen1） USB 2.0",
-      "macTimeMachine": false,
-      "warrantyYears": 1,
-      "weightG": 230,
-      "dimensions": "5TB：約76（W）×114（D）×20（H）mm（但し、突起物を除く）",
-      "features": [
-        "静音設計",
-        "データ移行アプリ内蔵"
-      ],
-      "imageUrl": "https://www.iodata.jp/image/hdph-utv5dk_l.jpg",
-      "speed": null,
-      "variants": [
-        {
-          "sku": "HDPH-UTV5DK",
-          "capacityGB": 5000,
-          "color": null,
-          "priceIncTax": 48950,
-          "priceExTax": 44500,
-          "jan": "4957180184395",
-          "status": "生産終了"
-        }
-      ],
-      "lastCheckedAt": "2026-12-02T14:56:28.868Z"
+      "lastCheckedAt": "2026-12-03T19:22:15.249Z"
     },
     {
       "id": "hdph-utv5dkb",
@@ -2295,7 +2133,7 @@
           "status": "現行"
         }
       ],
-      "lastCheckedAt": "2026-12-02T14:56:24.123Z"
+      "lastCheckedAt": "2026-12-03T19:22:00.950Z"
     },
     {
       "id": "hdph-utvb",
@@ -2404,7 +2242,7 @@
           "status": "現行"
         }
       ],
-      "lastCheckedAt": "2026-12-02T14:56:43.270Z"
+      "lastCheckedAt": "2026-12-03T19:22:05.715Z"
     },
     {
       "id": "hdpl-utab",
@@ -2475,7 +2313,7 @@
           "status": "在庫限り"
         }
       ],
-      "lastCheckedAt": "2026-12-02T14:58:50.550Z"
+      "lastCheckedAt": "2026-12-03T19:24:04.839Z"
     },
     {
       "id": "hdpl-utac",
@@ -2538,88 +2376,7 @@
           "status": "現行"
         }
       ],
-      "lastCheckedAt": "2026-12-02T14:58:45.602Z"
-    },
-    {
-      "id": "hdpx-uts",
-      "sourceUrl": "https://www.iodata.jp/product/hdd/portable/hdpx-uts/index.htm",
-      "seriesName": "HDPX-UTSシリーズ",
-      "category": "portable",
-      "mediaType": "HDD",
-      "formFactor": "portable",
-      "driveCount": 1,
-      "busPower": true,
-      "smartphone": false,
-      "smartphoneNote": null,
-      "tv": false,
-      "tvRecordingMain": false,
-      "pcWindows": true,
-      "pcMac": true,
-      "pcNote": "Windowsパソコン、Mac、Chromebook",
-      "gameConsole": false,
-      "gameNote": null,
-      "otherDevices": null,
-      "shockproof": false,
-      "shockNote": null,
-      "encryptionHw": false,
-      "encryptionSw": false,
-      "encryptionNote": null,
-      "deviceConnector": null,
-      "hostConnectors": [
-        "A"
-      ],
-      "cables": "USB 5Gbps（USB 3.2 Gen1）ケーブル（A - microBタイプ／30cm）",
-      "cableLengthCm": 30,
-      "interface": "USB 5Gbps（USB 3.2 Gen1）／USB 2.0",
-      "macTimeMachine": true,
-      "warrantyYears": 1,
-      "weightG": 130,
-      "dimensions": "約76（W）×114（D）×8.6（H）mm",
-      "features": [
-        "Mac Time Machine対応",
-        "静音設計"
-      ],
-      "imageUrl": "https://www.iodata.jp/image/hdpx-uts_l.jpg",
-      "speed": null,
-      "variants": [
-        {
-          "sku": "HDPX-UTS1K",
-          "capacityGB": 1000,
-          "color": null,
-          "priceIncTax": 20570,
-          "priceExTax": 18700,
-          "jan": "4957180130910",
-          "status": "生産終了"
-        },
-        {
-          "sku": "HDPX-UTS1S",
-          "capacityGB": 1000,
-          "color": null,
-          "priceIncTax": 20570,
-          "priceExTax": 18700,
-          "jan": "4957180130927",
-          "status": "生産終了"
-        },
-        {
-          "sku": "HDPX-UTS2K",
-          "capacityGB": 2000,
-          "color": null,
-          "priceIncTax": 25520,
-          "priceExTax": 23200,
-          "jan": "4957180130934",
-          "status": "生産終了"
-        },
-        {
-          "sku": "HDPX-UTS2S",
-          "capacityGB": 2000,
-          "color": null,
-          "priceIncTax": 25520,
-          "priceExTax": 23200,
-          "jan": "4957180130941",
-          "status": "生産終了"
-        }
-      ],
-      "lastCheckedAt": "2026-12-02T14:56:33.753Z"
+      "lastCheckedAt": "2026-12-03T19:24:00.061Z"
     },
     {
       "id": "hdpx-utsb",
@@ -2701,89 +2458,7 @@
           "status": "現行"
         }
       ],
-      "lastCheckedAt": "2026-12-02T14:56:19.328Z"
-    },
-    {
-      "id": "hdpx-utsc",
-      "sourceUrl": "https://www.iodata.jp/product/hdd/portable/hdpx-utsc/index.htm",
-      "seriesName": "HDPX-UTSCシリーズ",
-      "category": "portable",
-      "mediaType": "HDD",
-      "formFactor": "portable",
-      "driveCount": 1,
-      "busPower": true,
-      "smartphone": false,
-      "smartphoneNote": null,
-      "tv": false,
-      "tvRecordingMain": false,
-      "pcWindows": true,
-      "pcMac": true,
-      "pcNote": "Mac、Windowsパソコン",
-      "gameConsole": false,
-      "gameNote": null,
-      "otherDevices": null,
-      "shockproof": false,
-      "shockNote": null,
-      "encryptionHw": false,
-      "encryptionSw": false,
-      "encryptionNote": null,
-      "deviceConnector": "microB コネクター",
-      "hostConnectors": [
-        "A",
-        "C"
-      ],
-      "cables": "USBケーブル（USB-C - microB／30cm）、USBケーブル（A - microB／30cm）",
-      "cableLengthCm": 30,
-      "interface": "USB 5Gbps（USB 3.2 Gen1）／USB 2.0",
-      "macTimeMachine": true,
-      "warrantyYears": 1,
-      "weightG": 130,
-      "dimensions": "約76（W）× 114（D）× 8.6（H）mm",
-      "features": [
-        "Mac Time Machine対応",
-        "静音設計"
-      ],
-      "imageUrl": "https://www.iodata.jp/image/hdpx-utsc_l.jpg",
-      "speed": null,
-      "variants": [
-        {
-          "sku": "HDPX-UTSC1K",
-          "capacityGB": 1000,
-          "color": null,
-          "priceIncTax": 21890,
-          "priceExTax": 19900,
-          "jan": "4957180154893",
-          "status": "生産終了"
-        },
-        {
-          "sku": "HDPX-UTSC1S",
-          "capacityGB": 1000,
-          "color": null,
-          "priceIncTax": 21890,
-          "priceExTax": 19900,
-          "jan": "4957180154916",
-          "status": "生産終了"
-        },
-        {
-          "sku": "HDPX-UTSC2K",
-          "capacityGB": 2000,
-          "color": null,
-          "priceIncTax": 26730,
-          "priceExTax": 24300,
-          "jan": "4957180154909",
-          "status": "生産終了"
-        },
-        {
-          "sku": "HDPX-UTSC2S",
-          "capacityGB": 2000,
-          "color": null,
-          "priceIncTax": 26730,
-          "priceExTax": 24300,
-          "jan": "4957180154923",
-          "status": "生産終了"
-        }
-      ],
-      "lastCheckedAt": "2026-12-02T14:56:38.568Z"
+      "lastCheckedAt": "2026-12-03T19:21:56.297Z"
     },
     {
       "id": "hdpx-utscb",
@@ -2866,7 +2541,7 @@
           "status": "現行"
         }
       ],
-      "lastCheckedAt": "2026-12-02T14:56:14.511Z"
+      "lastCheckedAt": "2026-12-03T19:21:51.584Z"
     },
     {
       "id": "hdpz-utb",
@@ -2928,7 +2603,7 @@
           "status": "生産終了"
         }
       ],
-      "lastCheckedAt": "2026-12-02T14:58:55.330Z"
+      "lastCheckedAt": "2026-12-03T19:24:10.112Z"
     },
     {
       "id": "hdw-utcs",
@@ -3022,7 +2697,7 @@
           "status": "現行"
         }
       ],
-      "lastCheckedAt": "2026-12-02T14:55:30.497Z"
+      "lastCheckedAt": "2026-12-03T19:21:08.778Z"
     },
     {
       "id": "hdw-utnb",
@@ -3166,7 +2841,7 @@
           "status": "在庫限り"
         }
       ],
-      "lastCheckedAt": "2026-12-02T14:59:10.326Z"
+      "lastCheckedAt": "2026-12-03T19:24:24.896Z"
     },
     {
       "id": "hdw-utnc",
@@ -3310,7 +2985,7 @@
           "status": "受注生産"
         }
       ],
-      "lastCheckedAt": "2026-12-02T14:59:05.217Z"
+      "lastCheckedAt": "2026-12-03T19:24:19.879Z"
     },
     {
       "id": "hdw-utu",
@@ -3391,7 +3066,7 @@
           "status": "受注生産"
         }
       ],
-      "lastCheckedAt": "2026-12-02T14:59:00.173Z"
+      "lastCheckedAt": "2026-12-03T19:24:14.887Z"
     },
     {
       "id": "r-sspt-uf",
@@ -3484,7 +3159,7 @@
           "status": "現行"
         }
       ],
-      "lastCheckedAt": "2026-12-02T14:58:01.562Z"
+      "lastCheckedAt": "2026-12-03T19:23:17.200Z"
     },
     {
       "id": "ssca-suw",
@@ -3603,7 +3278,7 @@
           "status": "受注生産"
         }
       ],
-      "lastCheckedAt": "2026-12-02T14:57:47.000Z",
+      "lastCheckedAt": "2026-12-03T19:23:03.018Z",
       "pcOnly": true,
       "pcOnlyText": "セキュリティロックアプリは解除可能ですが、スマホ・タブレットでは動作未検証です。"
     },
@@ -3681,7 +3356,7 @@
           "status": "現行"
         }
       ],
-      "lastCheckedAt": "2026-12-02T14:57:56.741Z"
+      "lastCheckedAt": "2026-12-03T19:23:12.472Z"
     },
     {
       "id": "sspd-sutcb",
@@ -3771,7 +3446,7 @@
           "status": "受注生産"
         }
       ],
-      "lastCheckedAt": "2026-12-02T14:58:11.313Z"
+      "lastCheckedAt": "2026-12-03T19:23:27.024Z"
     },
     {
       "id": "sspd-sutcs",
@@ -3861,7 +3536,7 @@
           "status": "在庫限り"
         }
       ],
-      "lastCheckedAt": "2026-12-02T14:58:06.447Z"
+      "lastCheckedAt": "2026-12-03T19:23:22.026Z"
     },
     {
       "id": "sspj-utc",
@@ -3927,7 +3602,7 @@
           "status": "在庫限り"
         }
       ],
-      "lastCheckedAt": "2026-12-02T14:57:07.998Z"
+      "lastCheckedAt": "2026-12-03T19:22:24.712Z"
     },
     {
       "id": "sspj-utcb",
@@ -3993,7 +3668,7 @@
           "status": "現行"
         }
       ],
-      "lastCheckedAt": "2026-12-02T14:57:03.165Z"
+      "lastCheckedAt": "2026-12-03T19:22:19.956Z"
     },
     {
       "id": "sspq-usc",
@@ -4100,7 +3775,7 @@
           "status": "在庫限り"
         }
       ],
-      "lastCheckedAt": "2026-12-02T14:57:32.338Z"
+      "lastCheckedAt": "2026-12-03T19:22:48.698Z"
     },
     {
       "id": "sspq-uscb",
@@ -4208,7 +3883,7 @@
           "status": "現行"
         }
       ],
-      "lastCheckedAt": "2026-12-02T14:57:12.878Z"
+      "lastCheckedAt": "2026-12-03T19:22:29.471Z"
     },
     {
       "id": "sspr-suscb",
@@ -4283,7 +3958,7 @@
           "status": "在庫限り"
         }
       ],
-      "lastCheckedAt": "2026-12-02T14:57:51.873Z"
+      "lastCheckedAt": "2026-12-03T19:23:07.749Z"
     },
     {
       "id": "ssps-us",
@@ -4386,7 +4061,7 @@
           "status": "生産終了"
         }
       ],
-      "lastCheckedAt": "2026-12-02T14:57:22.533Z"
+      "lastCheckedAt": "2026-12-03T19:22:39.116Z"
     },
     {
       "id": "ssps-usb",
@@ -4444,7 +4119,7 @@
           "status": "現行"
         }
       ],
-      "lastCheckedAt": "2026-12-02T14:57:17.625Z"
+      "lastCheckedAt": "2026-12-03T19:22:34.162Z"
     },
     {
       "id": "ssps-uss",
@@ -4511,7 +4186,7 @@
           "status": "在庫限り"
         }
       ],
-      "lastCheckedAt": "2026-12-02T14:57:27.348Z"
+      "lastCheckedAt": "2026-12-03T19:22:43.890Z"
     },
     {
       "id": "sspu-tfcb",
@@ -4586,7 +4261,7 @@
           "status": "受注生産"
         }
       ],
-      "lastCheckedAt": "2026-12-02T14:57:42.021Z"
+      "lastCheckedAt": "2026-12-03T19:22:58.175Z"
     }
   ]
 }
