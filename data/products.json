@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20T21:12:24.387Z",
+  "updatedAt": "2026-12-22T00:09:47.951Z",
   "products": [
     {
       "id": "avhd-asb",
@@ -73,7 +73,7 @@
           "status": "現行"
         }
       ],
-      "lastCheckedAt": "2026-12-20T21:11:25.757Z"
+      "lastCheckedAt": "2026-12-22T00:08:48.145Z"
     },
     {
       "id": "avhd-asu",
@@ -147,7 +147,7 @@
           "status": "生産終了"
         }
       ],
-      "lastCheckedAt": "2026-12-20T21:11:40.192Z"
+      "lastCheckedAt": "2026-12-22T00:09:03.050Z"
     },
     {
       "id": "avhd-usb",
@@ -212,7 +212,7 @@
           "status": "現行"
         }
       ],
-      "lastCheckedAt": "2026-12-20T21:11:30.546Z"
+      "lastCheckedAt": "2026-12-22T00:08:53.159Z"
     },
     {
       "id": "avhd-usu",
@@ -286,7 +286,7 @@
           "status": "生産終了"
         }
       ],
-      "lastCheckedAt": "2026-12-20T21:11:35.255Z"
+      "lastCheckedAt": "2026-12-22T00:08:58.063Z"
     },
     {
       "id": "avhd-wrb",
@@ -351,7 +351,7 @@
           "status": "現行"
         }
       ],
-      "lastCheckedAt": "2026-12-20T21:11:20.987Z"
+      "lastCheckedAt": "2026-12-22T00:08:43.110Z"
     },
     {
       "id": "avhd-wru",
@@ -425,7 +425,7 @@
           "status": "生産終了"
         }
       ],
-      "lastCheckedAt": "2026-12-20T21:11:45.054Z"
+      "lastCheckedAt": "2026-12-22T00:09:08.024Z"
     },
     {
       "id": "avssd-rs",
@@ -489,7 +489,7 @@
           "status": "現行"
         }
       ],
-      "lastCheckedAt": "2026-12-20T21:10:37.517Z"
+      "lastCheckedAt": "2026-12-22T00:07:57.575Z"
     },
     {
       "id": "hd4-utn",
@@ -597,7 +597,7 @@
           "status": "在庫限り"
         }
       ],
-      "lastCheckedAt": "2026-12-20T21:12:24.387Z"
+      "lastCheckedAt": "2026-12-22T00:09:47.951Z"
     },
     {
       "id": "hd4-utnc",
@@ -705,7 +705,7 @@
           "status": "受注生産"
         }
       ],
-      "lastCheckedAt": "2026-12-20T21:12:19.420Z"
+      "lastCheckedAt": "2026-12-22T00:09:42.897Z"
     },
     {
       "id": "hdcx-utp",
@@ -786,7 +786,7 @@
           "status": "在庫限り"
         }
       ],
-      "lastCheckedAt": "2026-12-20T21:08:45.241Z"
+      "lastCheckedAt": "2026-12-22T00:06:04.015Z"
     },
     {
       "id": "hdd-utb",
@@ -894,7 +894,7 @@
           "status": "生産終了"
         }
       ],
-      "lastCheckedAt": "2026-12-20T21:08:59.929Z"
+      "lastCheckedAt": "2026-12-22T00:06:18.689Z"
     },
     {
       "id": "hdd-utc",
@@ -1003,7 +1003,7 @@
           "status": "現行"
         }
       ],
-      "lastCheckedAt": "2026-12-20T21:08:55.003Z"
+      "lastCheckedAt": "2026-12-22T00:06:13.874Z"
     },
     {
       "id": "hdja-sutc",
@@ -1093,7 +1093,7 @@
           "status": "現行"
         }
       ],
-      "lastCheckedAt": "2026-12-20T21:09:29.857Z"
+      "lastCheckedAt": "2026-12-22T00:06:48.603Z"
     },
     {
       "id": "hdja-utb",
@@ -1175,7 +1175,7 @@
           "status": "現行"
         }
       ],
-      "lastCheckedAt": "2026-12-20T21:08:35.567Z"
+      "lastCheckedAt": "2026-12-22T00:05:54.225Z"
     },
     {
       "id": "hdja-utnb",
@@ -1320,7 +1320,7 @@
           "status": "在庫限り"
         }
       ],
-      "lastCheckedAt": "2026-12-20T21:09:14.946Z"
+      "lastCheckedAt": "2026-12-22T00:06:33.780Z"
     },
     {
       "id": "hdja-utnc",
@@ -1464,7 +1464,7 @@
           "status": "現行"
         }
       ],
-      "lastCheckedAt": "2026-12-20T21:09:05.031Z"
+      "lastCheckedAt": "2026-12-22T00:06:23.609Z"
     },
     {
       "id": "hdja-utnldb",
@@ -1610,7 +1610,7 @@
           "status": "在庫限り"
         }
       ],
-      "lastCheckedAt": "2026-12-20T21:09:20.043Z"
+      "lastCheckedAt": "2026-12-22T00:06:38.932Z"
     },
     {
       "id": "hdja-utnldc",
@@ -1756,7 +1756,7 @@
           "status": "受注生産"
         }
       ],
-      "lastCheckedAt": "2026-12-20T21:09:25.021Z"
+      "lastCheckedAt": "2026-12-22T00:06:43.725Z"
     },
     {
       "id": "hdja-utr",
@@ -1846,7 +1846,7 @@
           "status": "在庫限り"
         }
       ],
-      "lastCheckedAt": "2026-12-20T21:08:40.415Z"
+      "lastCheckedAt": "2026-12-22T00:05:59.090Z"
     },
     {
       "id": "hdja-utu",
@@ -1927,7 +1927,7 @@
           "status": "現行"
         }
       ],
-      "lastCheckedAt": "2026-12-20T21:09:09.832Z"
+      "lastCheckedAt": "2026-12-22T00:06:28.609Z"
     },
     {
       "id": "hdpd-sutc",
@@ -2006,7 +2006,7 @@
           "status": "在庫限り"
         }
       ],
-      "lastCheckedAt": "2026-12-20T21:09:53.881Z"
+      "lastCheckedAt": "2026-12-22T00:07:12.923Z"
     },
     {
       "id": "hdpd-sutcs",
@@ -2078,7 +2078,7 @@
           "status": "生産終了"
         }
       ],
-      "lastCheckedAt": "2026-12-20T21:09:58.717Z"
+      "lastCheckedAt": "2026-12-22T00:07:17.873Z"
     },
     {
       "id": "hdph-utv5dkb",
@@ -2133,7 +2133,7 @@
           "status": "現行"
         }
       ],
-      "lastCheckedAt": "2026-12-20T21:09:44.131Z"
+      "lastCheckedAt": "2026-12-22T00:07:03.352Z"
     },
     {
       "id": "hdph-utvb",
@@ -2242,7 +2242,7 @@
           "status": "現行"
         }
       ],
-      "lastCheckedAt": "2026-12-20T21:09:49.080Z"
+      "lastCheckedAt": "2026-12-22T00:07:08.131Z"
     },
     {
       "id": "hdpl-utab",
@@ -2313,7 +2313,7 @@
           "status": "生産終了"
         }
       ],
-      "lastCheckedAt": "2026-12-20T21:11:59.610Z"
+      "lastCheckedAt": "2026-12-22T00:09:22.828Z"
     },
     {
       "id": "hdpl-utac",
@@ -2376,7 +2376,7 @@
           "status": "現行"
         }
       ],
-      "lastCheckedAt": "2026-12-20T21:11:49.904Z"
+      "lastCheckedAt": "2026-12-22T00:09:13.030Z"
     },
     {
       "id": "hdpx-utsb",
@@ -2458,7 +2458,7 @@
           "status": "現行"
         }
       ],
-      "lastCheckedAt": "2026-12-20T21:09:39.468Z"
+      "lastCheckedAt": "2026-12-22T00:06:58.538Z"
     },
     {
       "id": "hdpx-utscb",
@@ -2541,7 +2541,7 @@
           "status": "現行"
         }
       ],
-      "lastCheckedAt": "2026-12-20T21:09:34.625Z"
+      "lastCheckedAt": "2026-12-22T00:06:53.523Z"
     },
     {
       "id": "hdpz-utb",
@@ -2603,7 +2603,7 @@
           "status": "生産終了"
         }
       ],
-      "lastCheckedAt": "2026-12-20T21:11:54.769Z"
+      "lastCheckedAt": "2026-12-22T00:09:17.895Z"
     },
     {
       "id": "hdw-utcs",
@@ -2697,7 +2697,7 @@
           "status": "現行"
         }
       ],
-      "lastCheckedAt": "2026-12-20T21:08:50.086Z"
+      "lastCheckedAt": "2026-12-22T00:06:08.832Z"
     },
     {
       "id": "hdw-utnb",
@@ -2841,7 +2841,7 @@
           "status": "在庫限り"
         }
       ],
-      "lastCheckedAt": "2026-12-20T21:12:14.529Z"
+      "lastCheckedAt": "2026-12-22T00:09:38.076Z"
     },
     {
       "id": "hdw-utnc",
@@ -2985,7 +2985,7 @@
           "status": "受注生産"
         }
       ],
-      "lastCheckedAt": "2026-12-20T21:12:09.474Z"
+      "lastCheckedAt": "2026-12-22T00:09:32.845Z"
     },
     {
       "id": "hdw-utu",
@@ -3066,7 +3066,7 @@
           "status": "受注生産"
         }
       ],
-      "lastCheckedAt": "2026-12-20T21:12:04.452Z"
+      "lastCheckedAt": "2026-12-22T00:09:27.638Z"
     },
     {
       "id": "r-sspt-uf",
@@ -3159,7 +3159,7 @@
           "status": "現行"
         }
       ],
-      "lastCheckedAt": "2026-12-20T21:11:01.701Z"
+      "lastCheckedAt": "2026-12-22T00:08:22.918Z"
     },
     {
       "id": "ssca-suw",
@@ -3278,7 +3278,7 @@
           "status": "受注生産"
         }
       ],
-      "lastCheckedAt": "2026-12-20T21:10:47.316Z",
+      "lastCheckedAt": "2026-12-22T00:08:07.781Z",
       "pcOnly": true,
       "pcOnlyText": "セキュリティロックアプリは解除可能ですが、スマホ・タブレットでは動作未検証です。"
     },
@@ -3363,7 +3363,7 @@
           "status": "受注生産"
         }
       ],
-      "lastCheckedAt": "2026-12-20T21:11:06.529Z"
+      "lastCheckedAt": "2026-12-22T00:08:28.130Z"
     },
     {
       "id": "ssmg-uwcb",
@@ -3439,7 +3439,7 @@
           "status": "在庫限り"
         }
       ],
-      "lastCheckedAt": "2026-12-20T21:10:56.913Z"
+      "lastCheckedAt": "2026-12-22T00:08:18.010Z"
     },
     {
       "id": "sspd-sutcb",
@@ -3529,7 +3529,7 @@
           "status": "受注生産"
         }
       ],
-      "lastCheckedAt": "2026-12-20T21:11:16.215Z"
+      "lastCheckedAt": "2026-12-22T00:08:38.086Z"
     },
     {
       "id": "sspd-sutcs",
@@ -3619,7 +3619,7 @@
           "status": "生産終了"
         }
       ],
-      "lastCheckedAt": "2026-12-20T21:11:11.365Z"
+      "lastCheckedAt": "2026-12-22T00:08:33.202Z"
     },
     {
       "id": "sspj-utc",
@@ -3685,7 +3685,7 @@
           "status": "在庫限り"
         }
       ],
-      "lastCheckedAt": "2026-12-20T21:10:08.259Z"
+      "lastCheckedAt": "2026-12-22T00:07:27.949Z"
     },
     {
       "id": "sspj-utcb",
@@ -3751,7 +3751,7 @@
           "status": "現行"
         }
       ],
-      "lastCheckedAt": "2026-12-20T21:10:03.480Z"
+      "lastCheckedAt": "2026-12-22T00:07:22.801Z"
     },
     {
       "id": "sspq-usc",
@@ -3858,7 +3858,7 @@
           "status": "在庫限り"
         }
       ],
-      "lastCheckedAt": "2026-12-20T21:10:32.681Z"
+      "lastCheckedAt": "2026-12-22T00:07:52.598Z"
     },
     {
       "id": "sspq-uscb",
@@ -3966,7 +3966,7 @@
           "status": "現行"
         }
       ],
-      "lastCheckedAt": "2026-12-20T21:10:13.120Z"
+      "lastCheckedAt": "2026-12-22T00:07:32.755Z"
     },
     {
       "id": "sspr-suscb",
@@ -4041,7 +4041,7 @@
           "status": "在庫限り"
         }
       ],
-      "lastCheckedAt": "2026-12-20T21:10:52.088Z"
+      "lastCheckedAt": "2026-12-22T00:08:12.838Z"
     },
     {
       "id": "ssps-us",
@@ -4144,7 +4144,7 @@
           "status": "生産終了"
         }
       ],
-      "lastCheckedAt": "2026-12-20T21:10:22.850Z"
+      "lastCheckedAt": "2026-12-22T00:07:42.884Z"
     },
     {
       "id": "ssps-usb",
@@ -4202,7 +4202,7 @@
           "status": "現行"
         }
       ],
-      "lastCheckedAt": "2026-12-20T21:10:17.967Z"
+      "lastCheckedAt": "2026-12-22T00:07:37.745Z"
     },
     {
       "id": "ssps-uss",
@@ -4269,7 +4269,7 @@
           "status": "在庫限り"
         }
       ],
-      "lastCheckedAt": "2026-12-20T21:10:27.623Z"
+      "lastCheckedAt": "2026-12-22T00:07:47.819Z"
     },
     {
       "id": "sspu-tfcb",
@@ -4344,7 +4344,7 @@
           "status": "受注生産"
         }
       ],
-      "lastCheckedAt": "2026-12-20T21:10:42.383Z"
+      "lastCheckedAt": "2026-12-22T00:08:02.986Z"
     }
   ]
 }
