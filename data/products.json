@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-22T22:49:57.039Z",
+  "updatedAt": "2026-12-23T22:40:39.855Z",
   "products": [
     {
       "id": "avhd-asb",
@@ -73,7 +73,7 @@
           "status": "現行"
         }
       ],
-      "lastCheckedAt": "2026-12-22T22:48:58.174Z"
+      "lastCheckedAt": "2026-12-23T22:39:40.825Z"
     },
     {
       "id": "avhd-asu",
@@ -147,7 +147,7 @@
           "status": "生産終了"
         }
       ],
-      "lastCheckedAt": "2026-12-22T22:49:12.623Z"
+      "lastCheckedAt": "2026-12-23T22:39:55.285Z"
     },
     {
       "id": "avhd-usb",
@@ -212,7 +212,7 @@
           "status": "現行"
         }
       ],
-      "lastCheckedAt": "2026-12-22T22:49:02.962Z"
+      "lastCheckedAt": "2026-12-23T22:39:45.602Z"
     },
     {
       "id": "avhd-usu",
@@ -286,7 +286,7 @@
           "status": "生産終了"
         }
       ],
-      "lastCheckedAt": "2026-12-22T22:49:07.754Z"
+      "lastCheckedAt": "2026-12-23T22:39:50.464Z"
     },
     {
       "id": "avhd-wrb",
@@ -351,7 +351,7 @@
           "status": "現行"
         }
       ],
-      "lastCheckedAt": "2026-12-22T22:48:53.485Z"
+      "lastCheckedAt": "2026-12-23T22:39:36.002Z"
     },
     {
       "id": "avhd-wru",
@@ -425,7 +425,7 @@
           "status": "生産終了"
         }
       ],
-      "lastCheckedAt": "2026-12-22T22:49:17.435Z"
+      "lastCheckedAt": "2026-12-23T22:40:00.158Z"
     },
     {
       "id": "avssd-rs",
@@ -489,7 +489,7 @@
           "status": "現行"
         }
       ],
-      "lastCheckedAt": "2026-12-22T22:48:09.729Z"
+      "lastCheckedAt": "2026-12-23T22:38:52.051Z"
     },
     {
       "id": "hd4-utn",
@@ -540,7 +540,7 @@
           "priceIncTax": 169730,
           "priceExTax": 154300,
           "jan": "4957180162096",
-          "status": "在庫限り"
+          "status": "生産終了"
         },
         {
           "sku": "HD4-UTN16",
@@ -549,7 +549,7 @@
           "priceIncTax": 231220,
           "priceExTax": 210200,
           "jan": "4957180162102",
-          "status": "在庫限り"
+          "status": "生産終了"
         },
         {
           "sku": "HD4-UTN32",
@@ -558,7 +558,7 @@
           "priceIncTax": 428120,
           "priceExTax": 389200,
           "jan": "4957180162126",
-          "status": "在庫限り"
+          "status": "生産終了"
         },
         {
           "sku": "HD4-UTN48",
@@ -567,7 +567,7 @@
           "priceIncTax": 615120,
           "priceExTax": 559200,
           "jan": "4957180162133",
-          "status": "在庫限り"
+          "status": "生産終了"
         },
         {
           "sku": "HD4-UTN80",
@@ -576,7 +576,7 @@
           "priceIncTax": 984170,
           "priceExTax": 894700,
           "jan": "4957180162157",
-          "status": "在庫限り"
+          "status": "生産終了"
         },
         {
           "sku": "HD4-UTN96",
@@ -585,7 +585,7 @@
           "priceIncTax": 1168750,
           "priceExTax": 1062500,
           "jan": "4957180179346",
-          "status": "在庫限り"
+          "status": "生産終了"
         },
         {
           "sku": "HD4-UTN128",
@@ -594,10 +594,10 @@
           "priceIncTax": 1476310,
           "priceExTax": 1342100,
           "jan": "4957180186085",
-          "status": "在庫限り"
+          "status": "生産終了"
         }
       ],
-      "lastCheckedAt": "2026-12-22T22:49:57.039Z"
+      "lastCheckedAt": "2026-12-23T22:40:39.855Z"
     },
     {
       "id": "hd4-utnc",
@@ -705,7 +705,7 @@
           "status": "受注生産"
         }
       ],
-      "lastCheckedAt": "2026-12-22T22:49:52.064Z"
+      "lastCheckedAt": "2026-12-23T22:40:34.824Z"
     },
     {
       "id": "hdcx-utp",
@@ -786,7 +786,7 @@
           "status": "在庫限り"
         }
       ],
-      "lastCheckedAt": "2026-12-22T22:46:17.719Z"
+      "lastCheckedAt": "2026-12-23T22:36:55.972Z"
     },
     {
       "id": "hdd-utb",
@@ -894,7 +894,7 @@
           "status": "生産終了"
         }
       ],
-      "lastCheckedAt": "2026-12-22T22:46:32.182Z"
+      "lastCheckedAt": "2026-12-23T22:37:15.097Z"
     },
     {
       "id": "hdd-utc",
@@ -1003,7 +1003,7 @@
           "status": "現行"
         }
       ],
-      "lastCheckedAt": "2026-12-22T22:46:27.407Z"
+      "lastCheckedAt": "2026-12-23T22:37:10.323Z"
     },
     {
       "id": "hdja-sutc",
@@ -1093,7 +1093,7 @@
           "status": "現行"
         }
       ],
-      "lastCheckedAt": "2026-12-22T22:47:01.704Z"
+      "lastCheckedAt": "2026-12-23T22:37:44.775Z"
     },
     {
       "id": "hdja-utb",
@@ -1175,7 +1175,7 @@
           "status": "現行"
         }
       ],
-      "lastCheckedAt": "2026-12-22T22:46:07.830Z"
+      "lastCheckedAt": "2026-12-23T22:36:51.171Z"
     },
     {
       "id": "hdja-utnb",
@@ -1227,7 +1227,7 @@
           "priceIncTax": 29260,
           "priceExTax": 26600,
           "jan": "4957180165721",
-          "status": "在庫限り"
+          "status": "生産終了"
         },
         {
           "sku": "HDJA-UTN2B",
@@ -1236,7 +1236,7 @@
           "priceIncTax": 34100,
           "priceExTax": 31000,
           "jan": "4957180165738",
-          "status": "在庫限り"
+          "status": "生産終了"
         },
         {
           "sku": "HDJA-UTN3B",
@@ -1245,7 +1245,7 @@
           "priceIncTax": 40260,
           "priceExTax": 36600,
           "jan": "4957180165745",
-          "status": "在庫限り"
+          "status": "生産終了"
         },
         {
           "sku": "HDJA-UTN4B",
@@ -1254,7 +1254,7 @@
           "priceIncTax": 48950,
           "priceExTax": 44500,
           "jan": "4957180165752",
-          "status": "在庫限り"
+          "status": "生産終了"
         },
         {
           "sku": "HDJA-UTN6B",
@@ -1263,7 +1263,7 @@
           "priceIncTax": 78430,
           "priceExTax": 71300,
           "jan": "4957180165769",
-          "status": "在庫限り"
+          "status": "生産終了"
         },
         {
           "sku": "HDJA-UTN8B",
@@ -1272,7 +1272,7 @@
           "priceIncTax": 91960,
           "priceExTax": 83600,
           "jan": "4957180165776",
-          "status": "在庫限り"
+          "status": "生産終了"
         },
         {
           "sku": "HDJA-UTN12B",
@@ -1281,7 +1281,7 @@
           "priceIncTax": 145090,
           "priceExTax": 131900,
           "jan": "4957180165783",
-          "status": "在庫限り"
+          "status": "生産終了"
         },
         {
           "sku": "HDJA-UTN16B",
@@ -1290,7 +1290,7 @@
           "priceIncTax": 182050,
           "priceExTax": 165500,
           "jan": "4957180165790",
-          "status": "在庫限り"
+          "status": "生産終了"
         },
         {
           "sku": "HDJA-UTN20B",
@@ -1299,7 +1299,7 @@
           "priceIncTax": 206580,
           "priceExTax": 187800,
           "jan": "4957180165806",
-          "status": "在庫限り"
+          "status": "生産終了"
         },
         {
           "sku": "HDJA-UTN24B",
@@ -1308,7 +1308,7 @@
           "priceIncTax": 243540,
           "priceExTax": 221400,
           "jan": "4957180177397",
-          "status": "在庫限り"
+          "status": "生産終了"
         },
         {
           "sku": "HDJA-UTN32B",
@@ -1317,10 +1317,10 @@
           "priceIncTax": 317350,
           "priceExTax": 288500,
           "jan": "4957180186061",
-          "status": "在庫限り"
+          "status": "生産終了"
         }
       ],
-      "lastCheckedAt": "2026-12-22T22:46:46.754Z"
+      "lastCheckedAt": "2026-12-23T22:37:39.921Z"
     },
     {
       "id": "hdja-utnc",
@@ -1464,7 +1464,7 @@
           "status": "現行"
         }
       ],
-      "lastCheckedAt": "2026-12-22T22:46:37.169Z"
+      "lastCheckedAt": "2026-12-23T22:37:20.139Z"
     },
     {
       "id": "hdja-utnldb",
@@ -1517,7 +1517,7 @@
           "priceIncTax": 40260,
           "priceExTax": 36600,
           "jan": "4957180165813",
-          "status": "在庫限り"
+          "status": "生産終了"
         },
         {
           "sku": "HDJA-UTN2/LDB",
@@ -1526,7 +1526,7 @@
           "priceIncTax": 45100,
           "priceExTax": 41000,
           "jan": "4957180165820",
-          "status": "在庫限り"
+          "status": "生産終了"
         },
         {
           "sku": "HDJA-UTN3/LDB",
@@ -1535,7 +1535,7 @@
           "priceIncTax": 51260,
           "priceExTax": 46600,
           "jan": "4957180165837",
-          "status": "在庫限り"
+          "status": "生産終了"
         },
         {
           "sku": "HDJA-UTN4/LDB",
@@ -1544,7 +1544,7 @@
           "priceIncTax": 59950,
           "priceExTax": 54500,
           "jan": "4957180165844",
-          "status": "在庫限り"
+          "status": "生産終了"
         },
         {
           "sku": "HDJA-UTN6/LDB",
@@ -1553,7 +1553,7 @@
           "priceIncTax": 89430,
           "priceExTax": 81300,
           "jan": "4957180165851",
-          "status": "在庫限り"
+          "status": "生産終了"
         },
         {
           "sku": "HDJA-UTN8/LDB",
@@ -1562,7 +1562,7 @@
           "priceIncTax": 102960,
           "priceExTax": 93600,
           "jan": "4957180165868",
-          "status": "在庫限り"
+          "status": "生産終了"
         },
         {
           "sku": "HDJA-UTN12/LDB",
@@ -1571,7 +1571,7 @@
           "priceIncTax": 156090,
           "priceExTax": 141900,
           "jan": "4957180165875",
-          "status": "在庫限り"
+          "status": "生産終了"
         },
         {
           "sku": "HDJA-UTN16/LDB",
@@ -1580,7 +1580,7 @@
           "priceIncTax": 193050,
           "priceExTax": 175500,
           "jan": "4957180165882",
-          "status": "在庫限り"
+          "status": "生産終了"
         },
         {
           "sku": "HDJA-UTN20/LDB",
@@ -1589,7 +1589,7 @@
           "priceIncTax": 217580,
           "priceExTax": 197800,
           "jan": "4957180165899",
-          "status": "在庫限り"
+          "status": "生産終了"
         },
         {
           "sku": "HDJA-UTN24/LDB",
@@ -1598,7 +1598,7 @@
           "priceIncTax": 254540,
           "priceExTax": 231400,
           "jan": "4957180179216",
-          "status": "在庫限り"
+          "status": "生産終了"
         },
         {
           "sku": "HDJA-UTN32/LDB",
@@ -1607,10 +1607,10 @@
           "priceIncTax": 328350,
           "priceExTax": 298500,
           "jan": "4957180186078",
-          "status": "在庫限り"
+          "status": "生産終了"
         }
       ],
-      "lastCheckedAt": "2026-12-22T22:46:51.826Z"
+      "lastCheckedAt": "2026-12-23T22:37:35.046Z"
     },
     {
       "id": "hdja-utnldc",
@@ -1756,7 +1756,7 @@
           "status": "受注生産"
         }
       ],
-      "lastCheckedAt": "2026-12-22T22:46:56.829Z"
+      "lastCheckedAt": "2026-12-23T22:37:29.981Z"
     },
     {
       "id": "hdja-utr",
@@ -1807,7 +1807,7 @@
           "priceIncTax": 26730,
           "priceExTax": 24300,
           "jan": "4957180141695",
-          "status": "在庫限り"
+          "status": "生産終了"
         },
         {
           "sku": "HDJA-UT2R",
@@ -1816,7 +1816,7 @@
           "priceIncTax": 30470,
           "priceExTax": 27700,
           "jan": "4957180141701",
-          "status": "在庫限り"
+          "status": "生産終了"
         },
         {
           "sku": "HDJA-UT3R",
@@ -1834,7 +1834,7 @@
           "priceIncTax": 40260,
           "priceExTax": 36600,
           "jan": "4957180141725",
-          "status": "在庫限り"
+          "status": "生産終了"
         },
         {
           "sku": "HDJA-UT8R",
@@ -1843,10 +1843,10 @@
           "priceIncTax": 59950,
           "priceExTax": 54500,
           "jan": "4957180182476",
-          "status": "在庫限り"
+          "status": "生産終了"
         }
       ],
-      "lastCheckedAt": "2026-12-22T22:46:12.719Z"
+      "lastCheckedAt": "2026-12-23T22:37:00.723Z"
     },
     {
       "id": "hdja-utu",
@@ -1927,7 +1927,7 @@
           "status": "現行"
         }
       ],
-      "lastCheckedAt": "2026-12-22T22:46:42.033Z"
+      "lastCheckedAt": "2026-12-23T22:37:24.964Z"
     },
     {
       "id": "hdpd-sutc",
@@ -2006,7 +2006,7 @@
           "status": "在庫限り"
         }
       ],
-      "lastCheckedAt": "2026-12-22T22:47:25.698Z"
+      "lastCheckedAt": "2026-12-23T22:38:08.497Z"
     },
     {
       "id": "hdpd-sutcs",
@@ -2078,7 +2078,7 @@
           "status": "生産終了"
         }
       ],
-      "lastCheckedAt": "2026-12-22T22:47:30.611Z"
+      "lastCheckedAt": "2026-12-23T22:38:13.401Z"
     },
     {
       "id": "hdph-utv5dkb",
@@ -2133,7 +2133,7 @@
           "status": "現行"
         }
       ],
-      "lastCheckedAt": "2026-12-22T22:47:16.036Z"
+      "lastCheckedAt": "2026-12-23T22:37:59.012Z"
     },
     {
       "id": "hdph-utvb",
@@ -2242,7 +2242,7 @@
           "status": "現行"
         }
       ],
-      "lastCheckedAt": "2026-12-22T22:47:20.902Z"
+      "lastCheckedAt": "2026-12-23T22:38:03.762Z"
     },
     {
       "id": "hdpl-utab",
@@ -2313,7 +2313,7 @@
           "status": "生産終了"
         }
       ],
-      "lastCheckedAt": "2026-12-22T22:49:31.761Z"
+      "lastCheckedAt": "2026-12-23T22:40:14.707Z"
     },
     {
       "id": "hdpl-utac",
@@ -2376,7 +2376,7 @@
           "status": "現行"
         }
       ],
-      "lastCheckedAt": "2026-12-22T22:49:22.170Z"
+      "lastCheckedAt": "2026-12-23T22:40:04.957Z"
     },
     {
       "id": "hdpx-utsb",
@@ -2458,7 +2458,7 @@
           "status": "現行"
         }
       ],
-      "lastCheckedAt": "2026-12-22T22:47:11.340Z"
+      "lastCheckedAt": "2026-12-23T22:37:54.341Z"
     },
     {
       "id": "hdpx-utscb",
@@ -2541,7 +2541,7 @@
           "status": "現行"
         }
       ],
-      "lastCheckedAt": "2026-12-22T22:47:06.574Z"
+      "lastCheckedAt": "2026-12-23T22:37:49.552Z"
     },
     {
       "id": "hdpz-utb",
@@ -2603,7 +2603,7 @@
           "status": "生産終了"
         }
       ],
-      "lastCheckedAt": "2026-12-22T22:49:27.020Z"
+      "lastCheckedAt": "2026-12-23T22:40:09.839Z"
     },
     {
       "id": "hdw-utcs",
@@ -2697,7 +2697,7 @@
           "status": "現行"
         }
       ],
-      "lastCheckedAt": "2026-12-22T22:46:22.641Z"
+      "lastCheckedAt": "2026-12-23T22:37:05.581Z"
     },
     {
       "id": "hdw-utnb",
@@ -2748,7 +2748,7 @@
           "priceIncTax": 55110,
           "priceExTax": 50100,
           "jan": "4957180181080",
-          "status": "在庫限り"
+          "status": "生産終了"
         },
         {
           "sku": "HDW-UTNB4",
@@ -2757,7 +2757,7 @@
           "priceIncTax": 68640,
           "priceExTax": 62400,
           "jan": "4957180181097",
-          "status": "在庫限り"
+          "status": "生産終了"
         },
         {
           "sku": "HDW-UTNB6",
@@ -2766,7 +2766,7 @@
           "priceIncTax": 90970,
           "priceExTax": 82700,
           "jan": "4957180181103",
-          "status": "在庫限り"
+          "status": "生産終了"
         },
         {
           "sku": "HDW-UTNB8",
@@ -2775,7 +2775,7 @@
           "priceIncTax": 110660,
           "priceExTax": 100600,
           "jan": "4957180181110",
-          "status": "在庫限り"
+          "status": "生産終了"
         },
         {
           "sku": "HDW-UTNB12",
@@ -2784,7 +2784,7 @@
           "priceIncTax": 147620,
           "priceExTax": 134200,
           "jan": "4957180181127",
-          "status": "在庫限り"
+          "status": "生産終了"
         },
         {
           "sku": "HDW-UTNB16",
@@ -2793,7 +2793,7 @@
           "priceIncTax": 172150,
           "priceExTax": 156500,
           "jan": "4957180181134",
-          "status": "在庫限り"
+          "status": "生産終了"
         },
         {
           "sku": "HDW-UTNB24",
@@ -2802,7 +2802,7 @@
           "priceIncTax": 307560,
           "priceExTax": 279600,
           "jan": "4957180181141",
-          "status": "在庫限り"
+          "status": "生産終了"
         },
         {
           "sku": "HDW-UTNB32",
@@ -2811,7 +2811,7 @@
           "priceIncTax": 405900,
           "priceExTax": 369000,
           "jan": "4957180181158",
-          "status": "在庫限り"
+          "status": "生産終了"
         },
         {
           "sku": "HDW-UTNB40",
@@ -2820,7 +2820,7 @@
           "priceIncTax": 489610,
           "priceExTax": 445100,
           "jan": "4957180181165",
-          "status": "在庫限り"
+          "status": "生産終了"
         },
         {
           "sku": "HDW-UTNB48",
@@ -2829,7 +2829,7 @@
           "priceIncTax": 588060,
           "priceExTax": 534600,
           "jan": "4957180181172",
-          "status": "在庫限り"
+          "status": "生産終了"
         },
         {
           "sku": "HDW-UTNB64",
@@ -2838,10 +2838,10 @@
           "priceIncTax": 782100,
           "priceExTax": 711000,
           "jan": "4957180186955",
-          "status": "在庫限り"
+          "status": "生産終了"
         }
       ],
-      "lastCheckedAt": "2026-12-22T22:49:47.165Z"
+      "lastCheckedAt": "2026-12-23T22:40:29.813Z"
     },
     {
       "id": "hdw-utnc",
@@ -2985,7 +2985,7 @@
           "status": "受注生産"
         }
       ],
-      "lastCheckedAt": "2026-12-22T22:49:41.977Z"
+      "lastCheckedAt": "2026-12-23T22:40:24.690Z"
     },
     {
       "id": "hdw-utu",
@@ -3066,7 +3066,7 @@
           "status": "受注生産"
         }
       ],
-      "lastCheckedAt": "2026-12-22T22:49:36.866Z"
+      "lastCheckedAt": "2026-12-23T22:40:19.616Z"
     },
     {
       "id": "r-sspt-uf",
@@ -3159,7 +3159,7 @@
           "status": "現行"
         }
       ],
-      "lastCheckedAt": "2026-12-22T22:48:33.954Z"
+      "lastCheckedAt": "2026-12-23T22:39:16.557Z"
     },
     {
       "id": "ssca-suw",
@@ -3278,7 +3278,7 @@
           "status": "受注生産"
         }
       ],
-      "lastCheckedAt": "2026-12-22T22:48:19.463Z",
+      "lastCheckedAt": "2026-12-23T22:39:02.037Z",
       "pcOnly": true,
       "pcOnlyText": "セキュリティロックアプリは解除可能ですが、スマホ・タブレットでは動作未検証です。"
     },
@@ -3363,7 +3363,7 @@
           "status": "受注生産"
         }
       ],
-      "lastCheckedAt": "2026-12-22T22:48:38.788Z"
+      "lastCheckedAt": "2026-12-23T22:39:21.437Z"
     },
     {
       "id": "ssmg-uwcb",
@@ -3439,7 +3439,7 @@
           "status": "在庫限り"
         }
       ],
-      "lastCheckedAt": "2026-12-22T22:48:29.151Z"
+      "lastCheckedAt": "2026-12-23T22:39:11.650Z"
     },
     {
       "id": "sspd-sutcb",
@@ -3490,7 +3490,7 @@
           "priceIncTax": 63800,
           "priceExTax": 58000,
           "jan": "4957180188317",
-          "status": "現行"
+          "status": "在庫限り"
         },
         {
           "sku": "SSPD-SUTC1B",
@@ -3508,7 +3508,7 @@
           "priceIncTax": 162800,
           "priceExTax": 148000,
           "jan": "4957180188331",
-          "status": "現行"
+          "status": "在庫限り"
         },
         {
           "sku": "SSPD-SUTC4B",
@@ -3517,7 +3517,7 @@
           "priceIncTax": null,
           "priceExTax": null,
           "jan": "4957180188348",
-          "status": "受注生産"
+          "status": "在庫限り"
         },
         {
           "sku": "SSPD-SUTC8B",
@@ -3526,10 +3526,10 @@
           "priceIncTax": null,
           "priceExTax": null,
           "jan": "4957180188362",
-          "status": "受注生産"
+          "status": "在庫限り"
         }
       ],
-      "lastCheckedAt": "2026-12-22T22:48:48.713Z"
+      "lastCheckedAt": "2026-12-23T22:39:26.278Z"
     },
     {
       "id": "sspd-sutcs",
@@ -3598,7 +3598,7 @@
           "priceIncTax": 110220,
           "priceExTax": 100200,
           "jan": "4957180177618",
-          "status": "在庫限り"
+          "status": "生産終了"
         },
         {
           "sku": "SSPD-SUTC4/S",
@@ -3619,7 +3619,7 @@
           "status": "生産終了"
         }
       ],
-      "lastCheckedAt": "2026-12-22T22:48:43.844Z"
+      "lastCheckedAt": "2026-12-23T22:39:31.119Z"
     },
     {
       "id": "sspj-utc",
@@ -3685,7 +3685,7 @@
           "status": "在庫限り"
         }
       ],
-      "lastCheckedAt": "2026-12-22T22:47:40.170Z"
+      "lastCheckedAt": "2026-12-23T22:38:23.116Z"
     },
     {
       "id": "sspj-utcb",
@@ -3751,7 +3751,7 @@
           "status": "現行"
         }
       ],
-      "lastCheckedAt": "2026-12-22T22:47:35.363Z"
+      "lastCheckedAt": "2026-12-23T22:38:18.253Z"
     },
     {
       "id": "sspq-usc",
@@ -3858,7 +3858,7 @@
           "status": "在庫限り"
         }
       ],
-      "lastCheckedAt": "2026-12-22T22:48:04.922Z"
+      "lastCheckedAt": "2026-12-23T22:38:47.090Z"
     },
     {
       "id": "sspq-uscb",
@@ -3966,7 +3966,7 @@
           "status": "現行"
         }
       ],
-      "lastCheckedAt": "2026-12-22T22:47:45.215Z"
+      "lastCheckedAt": "2026-12-23T22:38:27.872Z"
     },
     {
       "id": "sspr-suscb",
@@ -4041,7 +4041,7 @@
           "status": "在庫限り"
         }
       ],
-      "lastCheckedAt": "2026-12-22T22:48:24.377Z"
+      "lastCheckedAt": "2026-12-23T22:39:06.796Z"
     },
     {
       "id": "ssps-us",
@@ -4144,7 +4144,7 @@
           "status": "生産終了"
         }
       ],
-      "lastCheckedAt": "2026-12-22T22:47:54.931Z"
+      "lastCheckedAt": "2026-12-23T22:38:37.562Z"
     },
     {
       "id": "ssps-usb",
@@ -4202,7 +4202,7 @@
           "status": "現行"
         }
       ],
-      "lastCheckedAt": "2026-12-22T22:47:49.959Z"
+      "lastCheckedAt": "2026-12-23T22:38:32.647Z"
     },
     {
       "id": "ssps-uss",
@@ -4269,7 +4269,7 @@
           "status": "在庫限り"
         }
       ],
-      "lastCheckedAt": "2026-12-22T22:48:00.004Z"
+      "lastCheckedAt": "2026-12-23T22:38:42.348Z"
     },
     {
       "id": "sspu-tfcb",
@@ -4344,7 +4344,7 @@
           "status": "受注生産"
         }
       ],
-      "lastCheckedAt": "2026-12-22T22:48:14.572Z"
+      "lastCheckedAt": "2026-12-23T22:38:56.910Z"
     }
   ]
 }
